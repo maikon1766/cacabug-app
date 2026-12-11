@@ -1,0 +1,31 @@
+{
+  "titulo": "cacabug",
+  "arquivo": "hub.html",
+  "itens": [
+    {
+      "path": "ferramentas/ai-studio/index.html",
+      "nome": "AI Studio PC",
+      "desc": "",
+      "on": false,
+      "icone": "ferramentas/ai-studio/icons/icon-192.png"
+    },
+    {
+      "path": "ferramentas/meu-chat/index.html",
+      "nome": "Meu Chat",
+      "desc": "",
+      "on": false,
+      "icone": "ferramentas/meu-chat/icons/icon-192.png"
+    },
+    {
+      "path": "index.html",
+      "nome": "Caça-Bug",
+      "desc": "",
+      "on": true,
+      "icone": "icons/icon.svg"
+    }
+  ],
+  "sub": "",
+  "logo": "",
+  "tema": "escuro",
+  "links": []
+}
